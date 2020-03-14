@@ -5,6 +5,7 @@ Some recommended steps for reviewing open PRs.
 3. Check if the changes (fixed issue) are **covered by tests**
 4. Check if the change is mentioned in **CHANGELOG** (no need for typos, docs and CI)
 
-Hints:
+## Hints and remarks
+
 - **be nice and constructive**, remember you fist PR and what helped you / made motivated to continue with contributing
-- use suggestions for simple edits when you know what it shall be intead of long description (you can still add short justification of your proposal) so the author can simply accept it...
+- **use suggestions** for simple edits when you know what it shall be intead of long description (you can still add short justification of your proposal) so the author can simply accept it...

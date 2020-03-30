@@ -1,5 +1,21 @@
+## Blog posts
+
+* [Trivial Multi-Node Training With Pytorch-Lightning](https://towardsdatascience.com/trivial-multi-node-training-with-pytorch-lightning-ff75dfb809bd)
 * [Converting From Keras To PyTorch Lightning](https://towardsdatascience.com/converting-from-keras-to-pytorch-lightning-be40326d7b7d)
+ In this tutorial, we’ll convert a Keras model into a PyTorch Lightning model to add another capability to your deep-learning ninja skills.
 * [Simplify And Scale Your PyTorch Code With PyTorch Lighting](https://towardsdatascience.com/how-to-refactor-your-pytorch-code-to-get-these-42-benefits-of-pytorch-lighting-6fdd0dc97538)
+ PyTorch Lightning is a very lightweight wrapper on PyTorch which is more like a coding standard than a framework. If you refactor your PyTorch code into the Lightning format you get the bells and whistles of top research teams without all the work. The format allows you to get rid of a ton of boilerplate code and makes it highly reproducible.
 * [Torchbearer Joins PyTorch Lightning](https://medium.com/pytorch/pytorch-frameworks-unite-torchbearer-joins-pytorch-lightning-c588e1e68c98)
 * [PyTorch Lightning 0.7.1 Release and Venture Funding](https://medium.com/pytorch/pytorch-lightning-0-7-1-release-and-venture-funding-dd12b2e75fb3)
+ The 0.7.1 release signals a new level of framework maturity. With major API changes behind us, this release paves the way to the major 1.0 milestone we aim to reach this year.
 * [En-Lightning Reinforcement Learning](https://towardsdatascience.com/en-lightning-reinforcement-learning-a155c217c3de)
+ This article looks at using PyTorch Lightning for the exciting domain of Reinforcement Learning (RL). Here we are going to build a standard Deep Q Network (DQN) model using the classic CartPole gym environment to illustrate how to start using Lightning to build your RL models.
+* [Custom classifier on top of BERT-like Language Model - guide](https://zablo.net/blog/post/custom-classifier-on-bert-model-guide-polemo2-sentiment-analysis)
+* [Training Neural Networks for Leela Zero With PyTorch](https://towardsdatascience.com/training-neural-networks-for-leela-zero-using-pytorch-and-pytorch-lightning-bbf588683065)
+ A simple training pipeline for Leela Zero implemented with PyTorch, PyTorch Lightning and Hydra
+* [Log PyTorchLightning metrics to Neptune](https://docs.neptune.ai/integrations/pytorch_lightning.html)
+* [Use Pytorch Lightning with Weights & Biases](https://app.wandb.ai/cayush/pytorchlightning/reports/Use-Pytorch-Lightning-with-Weights-%26-Biases--Vmlldzo2NjQ1Mw)
+
+## Videos
+
+* [Run PyTorch on TPU and GPU without changing code](https://www.youtube.com/watch?v=neuNEcN9FK4)

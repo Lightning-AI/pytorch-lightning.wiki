@@ -17,6 +17,7 @@
 * [Use Pytorch Lightning with Weights & Biases](https://app.wandb.ai/cayush/pytorchlightning/reports/Use-Pytorch-Lightning-with-Weights-%26-Biases--Vmlldzo2NjQ1Mw)
 * [Using Optuna to Optimize PyTorch Lightning Hyperparameters](https://medium.com/optuna/using-optuna-to-optimize-pytorch-lightning-hyperparameters-d9e04a481585) -
  Optuna is a hyperparameter optimization framework applicable to machine learning frameworks and black-box optimization solvers. PyTorch Lightning provides a lightweight PyTorch wrapper for better scaling with less code. Combining the two of them allows for automatic tuning of hyperparameters to find the best performing models.
+* [How to Keep Track of PyTorch Lightning Experiments with Neptune](https://neptune.ai/blog/pytorch-lightning-neptune-integration)
 
 ## Videos
 

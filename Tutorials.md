@@ -18,7 +18,13 @@
 * [Using Optuna to Optimize PyTorch Lightning Hyperparameters](https://medium.com/optuna/using-optuna-to-optimize-pytorch-lightning-hyperparameters-d9e04a481585) -
  Optuna is a hyperparameter optimization framework applicable to machine learning frameworks and black-box optimization solvers. PyTorch Lightning provides a lightweight PyTorch wrapper for better scaling with less code. Combining the two of them allows for automatic tuning of hyperparameters to find the best performing models.
 * [How to Keep Track of PyTorch Lightning Experiments with Neptune](https://neptune.ai/blog/pytorch-lightning-neptune-integration)
+* [How I built a Face Mask Detector for COVID-19 using PyTorch Lightning](https://towardsdatascience.com/how-i-built-a-face-mask-detector-for-covid-19-using-pytorch-lightning-67eb3752fd61)
 
 ## Videos
 
+* [PyTorch Lightning - William Falcon](https://www.youtube.com/watch?v=TM_jRrXYXxc) - 
+ In this talk William Falcon goes through the implementation details of the 10 most useful of these techniques, including DataLoaders, 16-bit precision, accumulated gradients and 4 different ways of distributing model training across hundreds of GPUs. We’ll also show how to use these already built-in in PyTorch Lightning, a Keras-like framework for ML researchers.
+* [Converting from PyTorch to PyTorch Lightning](https://www.youtube.com/watch?v=QHww1JH7IDU) - 
+ In this video, William Falcon refactors a PyTorch VAE into PyTorch Lightning. As it's obvious in the video, this was an honest attempt at refactoring a new repository without having prior knowledge of it. Despite this, the full conversion took under 45 minutes.
 * [Run PyTorch on TPU and GPU without changing code](https://www.youtube.com/watch?v=neuNEcN9FK4)
+* [Efficient PyTorch debugging with PyTorch Lightning](https://www.youtube.com/watch?v=BoiqJSAgPsQ)

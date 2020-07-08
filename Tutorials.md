@@ -34,6 +34,7 @@
 * [How To Tag Any Image Using Deep Learning](https://towardsdatascience.com/how-to-tag-any-image-using-deep-learning-84a0dc2e03c2)
 * [Distributed Deep Learning with Ansible, AWS and Pytorch Lightning. Part 1](https://towardsdatascience.com/distributed-deep-learning-with-ansible-aws-and-pytorch-lightning-part-1-91d500e1039f)
 * [Use Pytorch Lightning to Decouple Science science code from engineering code](https://medium.com/analytics-vidhya/use-pytorch-lightning-to-decouple-science-science-code-from-engineering-code-1e6f36cf6a1a)
+* [Productive NLP Experimentation with Python using Pytorch Lightning and Torchtext](https://towardsdatascience.com/productive-nlp-experimentation-with-python-using-pytorch-lightning-and-torchtext-256a4d00a26b)
 
 ## Videos
 

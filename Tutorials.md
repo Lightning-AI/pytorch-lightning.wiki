@@ -37,6 +37,8 @@
 * [Productive NLP Experimentation with Python using Pytorch Lightning and Torchtext](https://towardsdatascience.com/productive-nlp-experimentation-with-python-using-pytorch-lightning-and-torchtext-256a4d00a26b)
 * [Video Prediction using Deep Learning and PyTorch-lightning](https://towardsdatascience.com/video-prediction-using-convlstm-with-pytorch-lightning-27b195fd21a2)
  In this guide, I will show you how to code a Convolutional Long Short-Term Memory (ConvLSTM) using an autoencoder (seq2seq) architecture for frame prediction using the MovingMNIST dataset (but custom datasets can also easily be integrated).
+* [Automate Your Neural Network Training With PyTorch Lightning](https://medium.com/swlh/automate-your-neural-network-training-with-pytorch-lightning-1d7a981322d1)
+ PyTorch Lightning will automate your neural network training while staying your code simple, clean, and flexible. If you’re a researcher you will love this!
 
 ## Videos
 

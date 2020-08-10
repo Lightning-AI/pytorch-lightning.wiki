@@ -39,6 +39,7 @@
  In this guide, I will show you how to code a Convolutional Long Short-Term Memory (ConvLSTM) using an autoencoder (seq2seq) architecture for frame prediction using the MovingMNIST dataset (but custom datasets can also easily be integrated).
 * [Automate Your Neural Network Training With PyTorch Lightning](https://medium.com/swlh/automate-your-neural-network-training-with-pytorch-lightning-1d7a981322d1)
  PyTorch Lightning will automate your neural network training while staying your code simple, clean, and flexible. If you’re a researcher you will love this!
+* [TensorBoard with PyTorch Lightning](https://www.learnopencv.com/tensorboard-with-pytorch-lightning/)
 
 ## Videos
 

@@ -3,7 +3,7 @@
 These stats are generated with [repo_simple_stats.py](https://gist.github.com/Borda/67189c42b49ce6f0880452e550484cae).
 We have filters users with 2 or more issues/PPs...
 
-[updated 2020-07-24]
+[updated 2020-08-24]
 
 | user                                                              |   merged PRs |   commented PRs |   opened issues |   commented issues |   all opened |
 |:------------------------------------------------------------------|-------------:|----------------:|----------------:|-------------------:|-------------:|

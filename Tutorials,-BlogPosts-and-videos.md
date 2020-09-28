@@ -44,6 +44,8 @@
  Working as a core maintainer for PyTorch Lightning, I've grown a strong appreciation for the value of tests in software development. As I've been spinning up a new project at work, I've been spending a fair amount of time thinking about how we should test machine learning systems.
 * [Keeping Up with PyTorch Lightning and Hydra](https://medium.com/@peterkeunwoo/keeping-up-with-pytorch-lightning-and-hydra-31e8ed70b2cc)
  Last week, PyTorch Lightning 0.9.0 and Hydra’s fourth release candidate for 1.0.0 were released with a choke-full of new features and mostly final APIs. I thought it’d be a good time for me to revisit my side project Leela Zero PyTorch to see how these new versions can be integrated into it. In this post, I’ll talk about some of the new features of the two libraries, and how they helped Leela Zero PyTorch.
+* [EfficientDet Meets Pytorch-Lightning](https://medium.com/@YassineAlouini/efficientdet-meets-pytroch-lightning-6f1dcf3b73bd)
+ Welcome to this beginner friendly guide to object detection using EfficientDet. Similarly to what I have done in the NLP guide (check it here if you haven’t yet already), there will be a mix of theory, practice, and an application to the global wheat competition dataset.
 
 ## Videos
 
@@ -56,8 +58,6 @@
 * [Efficient PyTorch debugging with PyTorch Lightning](https://www.youtube.com/watch?v=BoiqJSAgPsQ)
 * [Lightning Data Modules](https://www.youtube.com/watch?v=L---MBeSXFw)
  In this video Nate Raw will walk you through how to make sharing and reusing data splits and transforms across projects easier with LightningDataModules.
-* [EfficientDet Meets Pytorch-Lightning](https://medium.com/@YassineAlouini/efficientdet-meets-pytroch-lightning-6f1dcf3b73bd)
- Welcome to this beginner friendly guide to object detection using EfficientDet. Similarly to what I have done in the NLP guide (check it here if you haven’t yet already), there will be a mix of theory, practice, and an application to the global wheat competition dataset.
 
 ## Video lectures
 * [From PyTorch to PyTorch Lightning](https://www.youtube.com/watch?v=DbESHcCoWbM)

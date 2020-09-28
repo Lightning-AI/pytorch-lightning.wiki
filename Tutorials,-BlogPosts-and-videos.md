@@ -56,6 +56,8 @@
 * [Efficient PyTorch debugging with PyTorch Lightning](https://www.youtube.com/watch?v=BoiqJSAgPsQ)
 * [Lightning Data Modules](https://www.youtube.com/watch?v=L---MBeSXFw)
  In this video Nate Raw will walk you through how to make sharing and reusing data splits and transforms across projects easier with LightningDataModules.
+* [EfficientDet Meets Pytorch-Lightning](https://medium.com/@YassineAlouini/efficientdet-meets-pytroch-lightning-6f1dcf3b73bd)
+ Welcome to this beginner friendly guide to object detection using EfficientDet. Similarly to what I have done in the NLP guide (check it here if you haven’t yet already), there will be a mix of theory, practice, and an application to the global wheat competition dataset.
 
 ## Video lectures
 * [From PyTorch to PyTorch Lightning](https://www.youtube.com/watch?v=DbESHcCoWbM)

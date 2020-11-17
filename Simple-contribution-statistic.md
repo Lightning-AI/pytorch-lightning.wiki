@@ -1,309 +1,332 @@
 ## Contributors
 
-These stats are generated with [repo_simple_stats.py](https://gist.github.com/Borda/67189c42b49ce6f0880452e550484cae).
+These stats are generated with [repoStats](https://borda.github.io/pyRepoStats/).
 We have filters users with 2 or more issues/PPs...
 
-[updated 2020-11-01]
+[updated 2020-11-17]
 
-| user                                                              |   merged PRs |   commented PRs |   opened issues |   commented issues |   all opened |
-|:------------------------------------------------------------------|-------------:|----------------:|----------------:|-------------------:|-------------:|
-| [williamFalcon](https://github.com/williamFalcon)                 |          542 |             436 |             108 |                726 |          709 |
-| [Borda](https://github.com/Borda)                                 |          345 |             462 |              52 |                599 |          434 |
-| [awaelchli](https://github.com/awaelchli)                         |          132 |             201 |              31 |                433 |          180 |
-| [edenlightning](https://github.com/edenlightning)                 |           28 |              40 |              54 |                151 |           89 |
-| [rohitgr7](https://github.com/rohitgr7)                           |           41 |              58 |              12 |                214 |           64 |
-| [ananthsub](https://github.com/ananthsub)                         |           27 |              14 |              23 |                 25 |           61 |
-| [SkafteNicki](https://github.com/SkafteNicki)                     |           44 |              34 |               2 |                124 |           55 |
-| [justusschock](https://github.com/justusschock)                   |           27 |              54 |              17 |                 70 |           51 |
-| [carmocca](https://github.com/carmocca)                           |           16 |               6 |              23 |                 21 |           47 |
-| [ydcjeff](https://github.com/ydcjeff)                             |           32 |              18 |               4 |                 64 |           45 |
-| [tchaton](https://github.com/tchaton)                             |            6 |               4 |              14 |                 17 |           40 |
-| [jeremyjordan](https://github.com/jeremyjordan)                   |           22 |              35 |              16 |                 44 |           38 |
-| [neggert](https://github.com/neggert)                             |           19 |              28 |              12 |                 51 |           33 |
-| [xiadingZ](https://github.com/xiadingZ)                           |            0 |               1 |              28 |                  5 |           28 |
-| [s-rog](https://github.com/s-rog)                                 |            8 |               8 |              18 |                 38 |           28 |
-| [Ir1d](https://github.com/Ir1d)                                   |           14 |               5 |              11 |                 21 |           27 |
-| [yukw777](https://github.com/yukw777)                             |           14 |               8 |               7 |                 22 |           25 |
-| [nateraw](https://github.com/nateraw)                             |           17 |               2 |               5 |                 32 |           25 |
-| [lezwon](https://github.com/lezwon)                               |           13 |               5 |               7 |                 30 |           24 |
-| [ruotianluo](https://github.com/ruotianluo)                       |            3 |               1 |              18 |                  3 |           21 |
-| [ananyahjha93](https://github.com/ananyahjha93)                   |           14 |              11 |               3 |                 58 |           20 |
-| [david-waterworth](https://github.com/david-waterworth)           |            3 |               0 |              16 |                  2 |           19 |
-| [tullie](https://github.com/tullie)                               |           11 |              11 |               3 |                 12 |           16 |
-| [NumesSanguis](https://github.com/NumesSanguis)                   |            2 |               0 |              13 |                  4 |           15 |
-| [S-aiueo32](https://github.com/S-aiueo32)                         |            4 |               1 |              10 |                  3 |           15 |
-| [kuynzereb](https://github.com/kuynzereb)                         |           13 |               3 |               2 |                  6 |           15 |
-| [Ceceu](https://github.com/Ceceu)                                 |            0 |               0 |              14 |                  4 |           14 |
-| [davinnovation](https://github.com/davinnovation)                 |            3 |               0 |               9 |                  2 |           14 |
-| [ethanwharris](https://github.com/ethanwharris)                   |           13 |              14 |               0 |                 20 |           14 |
-| [Vichoko](https://github.com/Vichoko)                             |            1 |               1 |              12 |                  3 |           13 |
-| [SeanNaren](https://github.com/SeanNaren)                         |            9 |              11 |               2 |                 12 |           13 |
-| [sshleifer](https://github.com/sshleifer)                         |            1 |               0 |              12 |                  4 |           13 |
-| [Vozf](https://github.com/Vozf)                                   |            5 |               1 |               8 |                  1 |           13 |
-| [ternaus](https://github.com/ternaus)                             |            0 |               1 |              12 |                  0 |           12 |
-| [sebftw](https://github.com/sebftw)                               |            7 |               0 |               4 |                  0 |           12 |
-| [ibeltagy](https://github.com/ibeltagy)                           |            3 |               0 |               9 |                  1 |           12 |
-| [akihironitta](https://github.com/akihironitta)                   |            6 |               0 |               5 |                  1 |           12 |
-| [teddykoker](https://github.com/teddykoker)                       |           10 |               9 |               1 |                 21 |           12 |
-| [pbmstrk](https://github.com/pbmstrk)                             |            4 |               0 |               8 |                  3 |           12 |
-| [zcain117](https://github.com/zcain117)                           |            9 |               2 |               0 |                  1 |           11 |
-| [alexeykarnachev](https://github.com/alexeykarnachev)             |            4 |               2 |               6 |                  5 |           11 |
-| [pamparana34](https://github.com/pamparana34)                     |            0 |               0 |              10 |                  2 |           10 |
-| [cmpute](https://github.com/cmpute)                               |            4 |               0 |               6 |                  5 |           10 |
-| [chrismaliszewski](https://github.com/chrismaliszewski)           |            0 |               1 |              10 |                  0 |           10 |
-| [sneiman](https://github.com/sneiman)                             |            1 |               0 |               9 |                 16 |           10 |
-| [nathanpainchaud](https://github.com/nathanpainchaud)             |            1 |               0 |               6 |                  3 |           10 |
-| [borisdayma](https://github.com/borisdayma)                       |            6 |               3 |               1 |                 13 |            9 |
-| [junwen-austin](https://github.com/junwen-austin)                 |            0 |               0 |               9 |                  4 |            9 |
-| [mpariente](https://github.com/mpariente)                         |            3 |               0 |               6 |                  2 |            9 |
-| [srush](https://github.com/srush)                                 |            2 |               2 |               5 |                  4 |            9 |
-| [anthonytec2](https://github.com/anthonytec2)                     |            2 |               1 |               6 |                  1 |            9 |
-| [Dunrar](https://github.com/Dunrar)                               |            0 |               0 |               9 |                  0 |            9 |
-| [bryant1410](https://github.com/bryant1410)                       |            7 |               0 |               2 |                  1 |            9 |
-| [festeh](https://github.com/festeh)                               |            4 |               3 |               5 |                 15 |            9 |
-| [areshytko](https://github.com/areshytko)                         |            3 |               0 |               6 |                  0 |            9 |
-| [hadim](https://github.com/hadim)                                 |            3 |               8 |               6 |                  9 |            9 |
-| [tgaddair](https://github.com/tgaddair)                           |            7 |              20 |               1 |                  7 |            9 |
-| [sebastienwood](https://github.com/sebastienwood)                 |            0 |               0 |               7 |                  2 |            8 |
-| [Rikorose](https://github.com/Rikorose)                           |            4 |               0 |               3 |                  0 |            8 |
-| [ddrevicky](https://github.com/ddrevicky)                         |            6 |               1 |               2 |                  7 |            8 |
-| [alok](https://github.com/alok)                                   |            3 |               0 |               4 |                  1 |            8 |
-| [DKandrew](https://github.com/DKandrew)                           |            2 |               0 |               6 |                  4 |            8 |
-| [ceyzaguirre4](https://github.com/ceyzaguirre4)                   |            3 |               0 |               3 |                  0 |            8 |
-| [turian](https://github.com/turian)                               |            0 |               0 |               7 |                  0 |            8 |
-| [kyoungrok0517](https://github.com/kyoungrok0517)                 |            0 |               0 |               8 |                  6 |            8 |
-| [siahuat0727](https://github.com/siahuat0727)                     |            5 |               0 |               3 |                  0 |            8 |
-| [romesco](https://github.com/romesco)                             |            5 |               3 |               3 |                  4 |            8 |
-| [chiragraman](https://github.com/chiragraman)                     |            1 |               0 |               7 |                  2 |            8 |
-| [olineumann](https://github.com/olineumann)                       |            4 |               0 |               2 |                 10 |            8 |
-| [Laksh1997](https://github.com/Laksh1997)                         |            0 |               1 |               6 |                  6 |            8 |
-| [moi90](https://github.com/moi90)                                 |            2 |               2 |               5 |                  2 |            8 |
-| [quinor](https://github.com/quinor)                               |            1 |               0 |               5 |                  3 |            7 |
-| [Colanim](https://github.com/Colanim)                             |            1 |               0 |               5 |                  1 |            7 |
-| [bmartinn](https://github.com/bmartinn)                           |            5 |               3 |               1 |                  3 |            7 |
-| [mateuszpieniak](https://github.com/mateuszpieniak)               |            2 |               0 |               5 |                  6 |            7 |
-| [ZhaofengWu](https://github.com/ZhaofengWu)                       |            0 |               2 |               6 |                  2 |            7 |
-| [Lucas-Steinmann](https://github.com/Lucas-Steinmann)             |            3 |               0 |               3 |                  1 |            7 |
-| [dvirginz](https://github.com/dvirginz)                           |            0 |               0 |               7 |                  6 |            7 |
-| [maxjeblick](https://github.com/maxjeblick)                       |            1 |               0 |               5 |                  2 |            7 |
-| [f4hy](https://github.com/f4hy)                                   |            5 |               3 |               1 |                  3 |            7 |
-| [bkkaggle](https://github.com/bkkaggle)                           |            2 |               0 |               5 |                  1 |            7 |
-| [matthew-z](https://github.com/matthew-z)                         |            2 |               0 |               3 |                  5 |            6 |
-| [EspenHa](https://github.com/EspenHa)                             |            3 |               0 |               3 |                  4 |            6 |
-| [PhilJd](https://github.com/PhilJd)                               |            3 |               0 |               3 |                  0 |            6 |
-| [ayberkydn](https://github.com/ayberkydn)                         |            2 |               0 |               2 |                  2 |            6 |
-| [drozzy](https://github.com/drozzy)                               |            0 |               0 |               6 |                  3 |            6 |
-| [expectopatronum](https://github.com/expectopatronum)             |            2 |               1 |               2 |                  6 |            6 |
-| [rmrao](https://github.com/rmrao)                                 |            2 |               0 |               4 |                  4 |            6 |
-| [ozen](https://github.com/ozen)                                   |            2 |               1 |               3 |                  3 |            6 |
-| [lkhphuc](https://github.com/lkhphuc)                             |            1 |               2 |               4 |                  3 |            6 |
-| [falceeffect](https://github.com/falceeffect)                     |            1 |               0 |               4 |                  1 |            6 |
-| [zhenhuahu](https://github.com/zhenhuahu)                         |            0 |               0 |               6 |                  0 |            6 |
-| [kumuji](https://github.com/kumuji)                               |            2 |               0 |               1 |                  1 |            6 |
-| [tshrjn](https://github.com/tshrjn)                               |            2 |               0 |               4 |                  2 |            6 |
-| [HarshSharma12](https://github.com/HarshSharma12)                 |            2 |               0 |               2 |                  1 |            6 |
-| [thschaaf](https://github.com/thschaaf)                           |            3 |               0 |               3 |                  0 |            6 |
-| [Nilanshrajput](https://github.com/Nilanshrajput)                 |            1 |               0 |               5 |                  1 |            6 |
-| [akshaykvnit](https://github.com/akshaykvnit)                     |            4 |               0 |               2 |                  1 |            6 |
-| [kossnick](https://github.com/kossnick)                           |            2 |               0 |               4 |                  0 |            6 |
-| [dreamgonfly](https://github.com/dreamgonfly)                     |            2 |               0 |               4 |                  1 |            6 |
-| [NickYi1990](https://github.com/NickYi1990)                       |            0 |               1 |               6 |                  3 |            6 |
-| [jloveric](https://github.com/jloveric)                           |            0 |               0 |               6 |                  0 |            6 |
-| [RafailFridman](https://github.com/RafailFridman)                 |            0 |               0 |               6 |                  1 |            6 |
-| [VitorGuizilini](https://github.com/VitorGuizilini)               |            1 |               0 |               5 |                  2 |            6 |
-| [brucemuller](https://github.com/brucemuller)                     |            0 |               0 |               5 |                  2 |            5 |
-| [vr25](https://github.com/vr25)                                   |            0 |               0 |               5 |                  1 |            5 |
-| [authman](https://github.com/authman)                             |            3 |               0 |               2 |                  1 |            5 |
-| [peymanpoozesh](https://github.com/peymanpoozesh)                 |            0 |               0 |               5 |                  0 |            5 |
-| [heytitle](https://github.com/heytitle)                           |            2 |               0 |               3 |                  0 |            5 |
-| [uditarora](https://github.com/uditarora)                         |            3 |               0 |               2 |                  1 |            5 |
-| [Darktex](https://github.com/Darktex)                             |            0 |               0 |               3 |                  2 |            5 |
-| [lgvaz](https://github.com/lgvaz)                                 |            1 |               0 |               3 |                  4 |            5 |
-| [c00k1ez](https://github.com/c00k1ez)                             |            2 |               0 |               2 |                  2 |            5 |
-| [nrjvarshney](https://github.com/nrjvarshney)                     |            0 |               0 |               5 |                  0 |            5 |
-| [mmiakashs](https://github.com/mmiakashs)                         |            0 |               0 |               3 |                  2 |            5 |
-| [wxc-kumar](https://github.com/wxc-kumar)                         |            0 |               0 |               5 |                  0 |            5 |
-| [xingzhaolee](https://github.com/xingzhaolee)                     |            1 |               0 |               3 |                  5 |            5 |
-| [oplatek](https://github.com/oplatek)                             |            1 |               1 |               3 |                  4 |            5 |
-| [djbyrne](https://github.com/djbyrne)                             |            3 |               0 |               2 |                  5 |            5 |
-| [ghost](https://github.com/ghost)                                 |            1 |               0 |               3 |                  1 |            5 |
-| [neighthan](https://github.com/neighthan)                         |            1 |               0 |               3 |                  0 |            5 |
-| [rzepinskip](https://github.com/rzepinskip)                       |            2 |               0 |               3 |                  1 |            5 |
-| [monney](https://github.com/monney)                               |            2 |               0 |               3 |                  0 |            5 |
-| [ShomyLiu](https://github.com/ShomyLiu)                           |            1 |               0 |               4 |                  0 |            5 |
-| [aiyolo](https://github.com/aiyolo)                               |            2 |               0 |               3 |                  2 |            5 |
-| [jbschiratti](https://github.com/jbschiratti)                     |            4 |               0 |               1 |                  3 |            5 |
-| [elliotwaite](https://github.com/elliotwaite)                     |            2 |               0 |               2 |                  0 |            5 |
-| [tbenst](https://github.com/tbenst)                               |            0 |               0 |               4 |                  3 |            5 |
-| [hjalmarlucius](https://github.com/hjalmarlucius)                 |            0 |               0 |               5 |                  0 |            5 |
-| [nrupatunga](https://github.com/nrupatunga)                       |            3 |               1 |               1 |                  0 |            5 |
-| [lucadiliello](https://github.com/lucadiliello)                   |            0 |               0 |               5 |                  2 |            5 |
-| [asrafulashiq](https://github.com/asrafulashiq)                   |            2 |               1 |               3 |                  2 |            5 |
-| [magic282](https://github.com/magic282)                           |            0 |               0 |               3 |                  5 |            4 |
-| [kevinc13](https://github.com/kevinc13)                           |            2 |               0 |               2 |                  1 |            4 |
-| [cuent](https://github.com/cuent)                                 |            4 |               1 |               0 |                  2 |            4 |
-| [Brechard](https://github.com/Brechard)                           |            0 |               0 |               4 |                  1 |            4 |
-| [smallzzy](https://github.com/smallzzy)                           |            1 |               0 |               2 |                  1 |            4 |
-| [VirajBagal](https://github.com/VirajBagal)                       |            0 |               0 |               4 |                  0 |            4 |
-| [elistevens](https://github.com/elistevens)                       |            0 |               0 |               4 |                  0 |            4 |
-| [ivannz](https://github.com/ivannz)                               |            2 |               1 |               1 |                  0 |            4 |
-| [abhinavg97](https://github.com/abhinavg97)                       |            2 |               0 |               2 |                  0 |            4 |
-| [oke-aditya](https://github.com/oke-aditya)                       |            1 |               1 |               2 |                  0 |            4 |
-| [polars05](https://github.com/polars05)                           |            0 |               0 |               4 |                  3 |            4 |
-| [YuxianMeng](https://github.com/YuxianMeng)                       |            0 |               0 |               4 |                  1 |            4 |
-| [tejasvi](https://github.com/tejasvi)                             |            4 |               0 |               0 |                  1 |            4 |
-| [gerardsn](https://github.com/gerardsn)                           |            0 |               0 |               3 |                  1 |            4 |
-| [johngrabner](https://github.com/johngrabner)                     |            0 |               0 |               4 |                  1 |            4 |
-| [JanSellner](https://github.com/JanSellner)                       |            2 |               0 |               2 |                  0 |            4 |
-| [vegovs](https://github.com/vegovs)                               |            0 |               0 |               4 |                  1 |            4 |
-| [beyondyoni](https://github.com/beyondyoni)                       |            0 |               0 |               1 |                  1 |            4 |
-| [thomasjpfan](https://github.com/thomasjpfan)                     |            3 |               0 |               1 |                  0 |            4 |
-| [marsggbo](https://github.com/marsggbo)                           |            0 |               0 |               4 |                  2 |            4 |
-| [xinfangliu](https://github.com/xinfangliu)                       |            0 |               0 |               4 |                  2 |            4 |
-| [lizhitwo](https://github.com/lizhitwo)                           |            0 |               0 |               4 |                  2 |            4 |
-| [ssaru](https://github.com/ssaru)                                 |            1 |               0 |               3 |                  0 |            4 |
-| [lorenzoFabbri](https://github.com/lorenzoFabbri)                 |            1 |               0 |               2 |                  1 |            4 |
-| [Data-drone](https://github.com/Data-drone)                       |            0 |               0 |               4 |                  0 |            4 |
-| [MarioIshac](https://github.com/MarioIshac)                       |            1 |               0 |               3 |                  2 |            4 |
-| [versatran01](https://github.com/versatran01)                     |            0 |               2 |               4 |                 10 |            4 |
-| [manipopopo](https://github.com/manipopopo)                       |            0 |               0 |               3 |                  1 |            4 |
-| [amitness](https://github.com/amitness)                           |            0 |               0 |               4 |                  0 |            4 |
-| [HenryJia](https://github.com/HenryJia)                           |            1 |               1 |               1 |                  8 |            4 |
-| [import-antigravity](https://github.com/import-antigravity)       |            0 |               1 |               4 |                  1 |            4 |
-| [mpaepper](https://github.com/mpaepper)                           |            0 |               0 |               4 |                  1 |            4 |
-| [cinjon](https://github.com/cinjon)                               |            3 |               1 |               1 |                  1 |            4 |
-| [jonashaag](https://github.com/jonashaag)                         |            1 |               0 |               3 |                  0 |            4 |
-| [abrahambotros](https://github.com/abrahambotros)                 |            1 |               0 |               2 |                  1 |            4 |
-| [fellnerse](https://github.com/fellnerse)                         |            0 |               0 |               4 |                  2 |            4 |
-| [LuposX](https://github.com/LuposX)                               |            0 |               0 |               4 |                  0 |            4 |
-| [LeeJZh](https://github.com/LeeJZh)                               |            1 |               0 |               3 |                  0 |            4 |
-| [Erlemar](https://github.com/Erlemar)                             |            1 |               0 |               3 |                  1 |            4 |
-| [colehurwitz](https://github.com/colehurwitz)                     |            1 |               0 |               3 |                  0 |            4 |
-| [sidhanthholalkere](https://github.com/sidhanthholalkere)         |            2 |               0 |               2 |                  4 |            4 |
-| [shijianjian](https://github.com/shijianjian)                     |            1 |               0 |               3 |                  5 |            4 |
-| [karlinjf](https://github.com/karlinjf)                           |            1 |               0 |               2 |                  0 |            4 |
-| [Anjum48](https://github.com/Anjum48)                             |            0 |               0 |               4 |                  8 |            4 |
-| [erinkim1](https://github.com/erinkim1)                           |            0 |               0 |               3 |                  1 |            4 |
-| [jakubczakon](https://github.com/jakubczakon)                     |            2 |               1 |               2 |                  3 |            4 |
-| [thepowerfuldeez](https://github.com/thepowerfuldeez)             |            0 |               0 |               4 |                  1 |            4 |
-| [peteriz](https://github.com/peteriz)                             |            2 |               0 |               2 |                  1 |            4 |
-| [Uroc327](https://github.com/Uroc327)                             |            0 |               0 |               4 |                  1 |            4 |
-| [pwwang](https://github.com/pwwang)                               |            1 |               0 |               3 |                  0 |            4 |
-| [LucFrachon](https://github.com/LucFrachon)                       |            0 |               0 |               4 |                  2 |            4 |
-| [undertherain](https://github.com/undertherain)                   |            0 |               0 |               4 |                  1 |            4 |
-| [pvnieo](https://github.com/pvnieo)                               |            0 |               1 |               4 |                  6 |            4 |
-| [dscarmo](https://github.com/dscarmo)                             |            0 |               0 |               3 |                 10 |            4 |
-| [AljoSt](https://github.com/AljoSt)                               |            0 |               0 |               4 |                  2 |            4 |
-| [desmondchchan](https://github.com/desmondchchan)                 |            0 |               0 |               4 |                  0 |            4 |
-| [thnkim](https://github.com/thnkim)                               |            0 |               0 |               4 |                  0 |            4 |
-| [saahiluppal](https://github.com/saahiluppal)                     |            0 |               0 |               4 |                  0 |            4 |
-| [tadejsv](https://github.com/tadejsv)                             |            0 |               0 |               4 |                  1 |            4 |
-| [TheStoneMX](https://github.com/TheStoneMX)                       |            2 |               0 |               1 |                  0 |            4 |
-| [tarepan](https://github.com/tarepan)                             |            0 |               0 |               2 |                  0 |            4 |
-| [mutasem-mattar](https://github.com/mutasem-mattar)               |            0 |               0 |               3 |                  0 |            3 |
-| [binshengliu](https://github.com/binshengliu)                     |            0 |               0 |               3 |                  2 |            3 |
-| [bartmch](https://github.com/bartmch)                             |            0 |               0 |               3 |                  1 |            3 |
-| [remisphere](https://github.com/remisphere)                       |            0 |               0 |               3 |                  1 |            3 |
-| [willprice](https://github.com/willprice)                         |            1 |               0 |               2 |                  2 |            3 |
-| [hadarishav](https://github.com/hadarishav)                       |            0 |               0 |               3 |                  0 |            3 |
-| [nsidn98](https://github.com/nsidn98)                             |            0 |               0 |               3 |                  1 |            3 |
-| [Guitaricet](https://github.com/Guitaricet)                       |            1 |               0 |               2 |                  0 |            3 |
-| [neergaard](https://github.com/neergaard)                         |            0 |               0 |               3 |                  1 |            3 |
-| [ericharper](https://github.com/ericharper)                       |            2 |               0 |               1 |                  0 |            3 |
-| [Molaire](https://github.com/Molaire)                             |            1 |               0 |               2 |                  1 |            3 |
-| [ricardorei](https://github.com/ricardorei)                       |            0 |               0 |               3 |                  0 |            3 |
-| [shreyasbapat](https://github.com/shreyasbapat)                   |            2 |               0 |               1 |                  2 |            3 |
-| [armavox](https://github.com/armavox)                             |            1 |               0 |               2 |                  0 |            3 |
-| [soulhi-vz](https://github.com/soulhi-vz)                         |            0 |               0 |               3 |                  0 |            3 |
-| [yairkit](https://github.com/yairkit)                             |            0 |               0 |               3 |                  0 |            3 |
-| [hirune924](https://github.com/hirune924)                         |            0 |               0 |               3 |                  0 |            3 |
-| [matthaeusheer](https://github.com/matthaeusheer)                 |            0 |               0 |               3 |                  2 |            3 |
-| [schwobr](https://github.com/schwobr)                             |            1 |               0 |               2 |                  1 |            3 |
-| [IncubatorShokuhou](https://github.com/IncubatorShokuhou)         |            0 |               0 |               3 |                  0 |            3 |
-| [shubhamagarwal92](https://github.com/shubhamagarwal92)           |            0 |               1 |               1 |                  1 |            3 |
-| [ssakhavi](https://github.com/ssakhavi)                           |            1 |               0 |               1 |                  1 |            3 |
-| [deng-cy](https://github.com/deng-cy)                             |            0 |               0 |               3 |                  3 |            3 |
-| [wongjoel](https://github.com/wongjoel)                           |            1 |               0 |               2 |                  0 |            3 |
-| [HansBambel](https://github.com/HansBambel)                       |            1 |               0 |               2 |                  9 |            3 |
-| [minhduc0711](https://github.com/minhduc0711)                     |            1 |               0 |               2 |                  0 |            3 |
-| [ctlaltdefeat](https://github.com/ctlaltdefeat)                   |            1 |               0 |               0 |                  1 |            3 |
-| [skmatz](https://github.com/skmatz)                               |            3 |               0 |               0 |                  1 |            3 |
-| [zphang](https://github.com/zphang)                               |            2 |               0 |               1 |                  1 |            3 |
-| [dchatterjee172](https://github.com/dchatterjee172)               |            0 |               0 |               3 |                  0 |            3 |
-| [sabetAI](https://github.com/sabetAI)                             |            0 |               0 |               3 |                  1 |            3 |
-| [JanRuettinger](https://github.com/JanRuettinger)                 |            0 |               0 |               3 |                  1 |            3 |
-| [ClaartjeBarkhof](https://github.com/ClaartjeBarkhof)             |            0 |               0 |               3 |                  1 |            3 |
-| [shivdhar](https://github.com/shivdhar)                           |            2 |               0 |               1 |                  1 |            3 |
-| [VasudevGupta7](https://github.com/VasudevGupta7)                 |            1 |               0 |               1 |                  0 |            3 |
-| [bobofzhang](https://github.com/bobofzhang)                       |            0 |               0 |               3 |                  0 |            3 |
-| [CarloLucibello](https://github.com/CarloLucibello)               |            0 |               4 |               3 |                  1 |            3 |
-| [shrinath-suresh](https://github.com/shrinath-suresh)             |            0 |               0 |               3 |                  0 |            3 |
-| [MattPainter01](https://github.com/MattPainter01)                 |            2 |               3 |               1 |                  2 |            3 |
-| [shoarora](https://github.com/shoarora)                           |            1 |               0 |               2 |                  1 |            3 |
-| [bighuang624](https://github.com/bighuang624)                     |            0 |               0 |               3 |                  0 |            3 |
-| [ArthDh](https://github.com/ArthDh)                               |            0 |               0 |               3 |                  2 |            3 |
-| [onkyo14taro](https://github.com/onkyo14taro)                     |            1 |               0 |               1 |                  0 |            3 |
-| [eqs](https://github.com/eqs)                                     |            1 |               0 |               2 |                  0 |            3 |
-| [mauvilsa](https://github.com/mauvilsa)                           |            1 |               0 |               2 |                  1 |            3 |
-| [maximsch2](https://github.com/maximsch2)                         |            2 |               1 |               1 |                  0 |            3 |
-| [SubodhDahal](https://github.com/SubodhDahal)                     |            1 |               0 |               2 |                  0 |            3 |
-| [baeseongsu](https://github.com/baeseongsu)                       |            1 |               0 |               1 |                  0 |            3 |
-| [Diuven](https://github.com/Diuven)                               |            2 |               0 |               1 |                  1 |            3 |
-| [harpone](https://github.com/harpone)                             |            0 |               0 |               3 |                  1 |            3 |
-| [tcwalther](https://github.com/tcwalther)                         |            0 |               0 |               3 |                  1 |            3 |
-| [dalmia](https://github.com/dalmia)                               |            0 |               0 |               3 |                  0 |            3 |
-| [AtomScott](https://github.com/AtomScott)                         |            0 |               0 |               3 |                  1 |            3 |
-| [mikerossgithub](https://github.com/mikerossgithub)               |            0 |               0 |               2 |                  1 |            3 |
-| [dulayjm](https://github.com/dulayjm)                             |            0 |               0 |               1 |                  0 |            3 |
-| [itsikad](https://github.com/itsikad)                             |            0 |               0 |               3 |                  4 |            3 |
-| [psinger](https://github.com/psinger)                             |            1 |               0 |               1 |                  2 |            3 |
-| [fperazzi](https://github.com/fperazzi)                           |            0 |               0 |               3 |                  0 |            3 |
-| [XDynames](https://github.com/XDynames)                           |            1 |               0 |               2 |                  1 |            3 |
-| [fschlatt](https://github.com/fschlatt)                           |            1 |               1 |               2 |                  1 |            3 |
-| [danieltudosiu](https://github.com/danieltudosiu)                 |            0 |               0 |               3 |                  2 |            3 |
-| [vobecant](https://github.com/vobecant)                           |            0 |               0 |               3 |                  0 |            3 |
-| [Shreeyak](https://github.com/Shreeyak)                           |            0 |               0 |               3 |                  4 |            3 |
-| [jGsch](https://github.com/jGsch)                                 |            0 |               0 |               3 |                  0 |            3 |
-| [liyiwei979621500](https://github.com/liyiwei979621500)           |            0 |               0 |               3 |                  0 |            3 |
-| [nikvaessen](https://github.com/nikvaessen)                       |            0 |               0 |               3 |                  0 |            3 |
-| [VismantasD](https://github.com/VismantasD)                       |            1 |               0 |               2 |                  0 |            3 |
-| [Varal7](https://github.com/Varal7)                               |            1 |               0 |               2 |                  0 |            3 |
-| [Llannelongue](https://github.com/Llannelongue)                   |            1 |               0 |               2 |                  0 |            3 |
-| [jiwidi](https://github.com/jiwidi)                               |            0 |               0 |               3 |                  0 |            3 |
-| [kwanUm](https://github.com/kwanUm)                               |            0 |               0 |               2 |                  4 |            3 |
-| [hbredin](https://github.com/hbredin)                             |            1 |               0 |               2 |                  2 |            3 |
-| [tamyiuchau](https://github.com/tamyiuchau)                       |            1 |               0 |               1 |                  0 |            3 |
-| [aeryen](https://github.com/aeryen)                               |            0 |               0 |               3 |                  1 |            3 |
-| [wietsedv](https://github.com/wietsedv)                           |            0 |               0 |               2 |                  0 |            3 |
-| [egonuel](https://github.com/egonuel)                             |            0 |               0 |               3 |                  0 |            3 |
-| [vincentzlt](https://github.com/vincentzlt)                       |            0 |               0 |               3 |                  1 |            3 |
-| [HHousen](https://github.com/HHousen)                             |            1 |               0 |               1 |                  0 |            3 |
-| [adriangrepo](https://github.com/adriangrepo)                     |            0 |               0 |               3 |                  0 |            3 |
-| [rbracco](https://github.com/rbracco)                             |            0 |               0 |               3 |                  2 |            3 |
-| [ashwinb](https://github.com/ashwinb)                             |            2 |               1 |               1 |                  0 |            3 |
-| [benihime91](https://github.com/benihime91)                       |            0 |               0 |               3 |                  0 |            3 |
-| [drazellan](https://github.com/drazellan)                         |            0 |               0 |               3 |                  0 |            3 |
-| [Deeksha2501](https://github.com/Deeksha2501)                     |            1 |               0 |               2 |                  0 |            3 |
-| [chris-clem](https://github.com/chris-clem)                       |            0 |               0 |               3 |                  3 |            3 |
-| [mstewart141](https://github.com/mstewart141)                     |            0 |               0 |               3 |                  0 |            3 |
-| [lucmos](https://github.com/lucmos)                               |            0 |               1 |               3 |                  0 |            3 |
-| [TylerYep](https://github.com/TylerYep)                           |            1 |               0 |               2 |                  1 |            3 |
-| [stas6626](https://github.com/stas6626)                           |            1 |               0 |               2 |                  3 |            3 |
-| [kepler](https://github.com/kepler)                               |            3 |               0 |               0 |                  1 |            3 |
-| [karanchahal](https://github.com/karanchahal)                     |            0 |               0 |               3 |                  1 |            3 |
-| [huyvnphan](https://github.com/huyvnphan)                         |            0 |               0 |               3 |                  4 |            3 |
-| [swethmandava](https://github.com/swethmandava)                   |            0 |               0 |               2 |                  0 |            3 |
-| [tsteffek](https://github.com/tsteffek)                           |            0 |               0 |               3 |                  1 |            3 |
-| [catalys1](https://github.com/catalys1)                           |            0 |               0 |               3 |                  1 |            3 |
-| [christabella](https://github.com/christabella)                   |            1 |               0 |               2 |                  1 |            3 |
-| [p-wein](https://github.com/p-wein)                               |            1 |               0 |               2 |                  0 |            3 |
-| [jgbos](https://github.com/jgbos)                                 |            0 |               0 |               3 |                  3 |            3 |
-| [aced125](https://github.com/aced125)                             |            0 |               0 |               3 |                  3 |            3 |
-| [akhti](https://github.com/akhti)                                 |            3 |               1 |               0 |                  0 |            3 |
-| [david-alexander-white](https://github.com/david-alexander-white) |            1 |               0 |               2 |                  0 |            3 |
-| [rcmalli](https://github.com/rcmalli)                             |            0 |               0 |               3 |                  0 |            3 |
-| [DrClick](https://github.com/DrClick)                             |            0 |               0 |               2 |                  2 |            3 |
-| [ameliatqy](https://github.com/ameliatqy)                         |            0 |               0 |               1 |                  0 |            3 |
-| [mortonjt](https://github.com/mortonjt)                           |            1 |               0 |               2 |                  0 |            3 |
-| [rotabulo](https://github.com/rotabulo)                           |            0 |               0 |               3 |                  1 |            3 |
-| [jeffling](https://github.com/jeffling)                           |            2 |              15 |               1 |                 29 |            3 |
+| user                                                              |   merged PRs |   commented PRs |   opened issues |   commented issues |
+|:------------------------------------------------------------------|-------------:|----------------:|----------------:|-------------------:|
+| [williamFalcon](https://github.com/williamFalcon)                 |          551 |             440 |             109 |                728 |
+| [Borda](https://github.com/Borda)                                 |          357 |             491 |              53 |                619 |
+| [awaelchli](https://github.com/awaelchli)                         |          133 |             209 |              34 |                446 |
+| [SkafteNicki](https://github.com/SkafteNicki)                     |           49 |              40 |               2 |                140 |
+| [rohitgr7](https://github.com/rohitgr7)                           |           45 |              63 |              13 |                230 |
+| [ydcjeff](https://github.com/ydcjeff)                             |           38 |              20 |               4 |                 76 |
+| [edenlightning](https://github.com/edenlightning)                 |           30 |              48 |              63 |                168 |
+| [ananthsub](https://github.com/ananthsub)                         |           29 |              14 |              24 |                 27 |
+| [justusschock](https://github.com/justusschock)                   |           29 |              54 |              18 |                 73 |
+| [jeremyjordan](https://github.com/jeremyjordan)                   |           22 |              35 |              17 |                 45 |
+| [tchaton](https://github.com/tchaton)                             |           22 |               5 |              16 |                 35 |
+| [neggert](https://github.com/neggert)                             |           19 |              28 |              12 |                 51 |
+| [carmocca](https://github.com/carmocca)                           |           18 |               8 |              24 |                 28 |
+| [nateraw](https://github.com/nateraw)                             |           17 |               2 |               5 |                 32 |
+| [ananyahjha93](https://github.com/ananyahjha93)                   |           15 |              11 |               4 |                 59 |
+| [Ir1d](https://github.com/Ir1d)                                   |           14 |               5 |              11 |                 21 |
+| [yukw777](https://github.com/yukw777)                             |           14 |               8 |               7 |                 22 |
+| [ethanwharris](https://github.com/ethanwharris)                   |           13 |              14 |               0 |                 20 |
+| [kuynzereb](https://github.com/kuynzereb)                         |           13 |               3 |               2 |                  6 |
+| [lezwon](https://github.com/lezwon)                               |           13 |               5 |               7 |                 30 |
+| [tullie](https://github.com/tullie)                               |           11 |              11 |               3 |                 12 |
+| [SeanNaren](https://github.com/SeanNaren)                         |           11 |              27 |               2 |                 26 |
+| [teddykoker](https://github.com/teddykoker)                       |           10 |              14 |               1 |                 23 |
+| [zcain117](https://github.com/zcain117)                           |            9 |               2 |               0 |                  1 |
+| [s-rog](https://github.com/s-rog)                                 |            9 |              11 |              18 |                 50 |
+| [tgaddair](https://github.com/tgaddair)                           |            8 |              20 |               1 |                  7 |
+| [akihironitta](https://github.com/akihironitta)                   |            7 |               0 |               5 |                  1 |
+| [bryant1410](https://github.com/bryant1410)                       |            7 |               0 |               2 |                  1 |
+| [sebftw](https://github.com/sebftw)                               |            7 |               0 |               4 |                  0 |
+| [ddrevicky](https://github.com/ddrevicky)                         |            6 |               1 |               2 |                  8 |
+| [borisdayma](https://github.com/borisdayma)                       |            6 |               3 |               1 |                 13 |
+| [bmartinn](https://github.com/bmartinn)                           |            5 |               3 |               1 |                  3 |
+| [romesco](https://github.com/romesco)                             |            5 |               3 |               3 |                  4 |
+| [Vozf](https://github.com/Vozf)                                   |            5 |               2 |              10 |                  3 |
+| [f4hy](https://github.com/f4hy)                                   |            5 |               3 |               1 |                  3 |
+| [siahuat0727](https://github.com/siahuat0727)                     |            5 |               0 |               3 |                  0 |
+| [cuent](https://github.com/cuent)                                 |            4 |               1 |               0 |                  2 |
+| [tejasvi](https://github.com/tejasvi)                             |            4 |               0 |               0 |                  1 |
+| [olineumann](https://github.com/olineumann)                       |            4 |               0 |               2 |                 10 |
+| [EspenHa](https://github.com/EspenHa)                             |            4 |               0 |               3 |                  4 |
+| [Rikorose](https://github.com/Rikorose)                           |            4 |               0 |               3 |                  0 |
+| [akshaykvnit](https://github.com/akshaykvnit)                     |            4 |               0 |               2 |                  1 |
+| [jbschiratti](https://github.com/jbschiratti)                     |            4 |               0 |               1 |                  3 |
+| [festeh](https://github.com/festeh)                               |            4 |               3 |               5 |                 15 |
+| [S-aiueo32](https://github.com/S-aiueo32)                         |            4 |               1 |              10 |                  3 |
+| [cmpute](https://github.com/cmpute)                               |            4 |               0 |               6 |                  5 |
+| [pbmstrk](https://github.com/pbmstrk)                             |            4 |               0 |               8 |                  3 |
+| [alexeykarnachev](https://github.com/alexeykarnachev)             |            4 |               2 |               6 |                  5 |
+| [thschaaf](https://github.com/thschaaf)                           |            3 |               0 |               3 |                  0 |
+| [ibeltagy](https://github.com/ibeltagy)                           |            3 |               0 |               9 |                  1 |
+| [NumesSanguis](https://github.com/NumesSanguis)                   |            3 |               2 |              15 |                  4 |
+| [david-waterworth](https://github.com/david-waterworth)           |            3 |               0 |              17 |                  2 |
+| [davinnovation](https://github.com/davinnovation)                 |            3 |               0 |               9 |                  2 |
+| [alok](https://github.com/alok)                                   |            3 |               0 |               4 |                  1 |
+| [cinjon](https://github.com/cinjon)                               |            3 |               1 |               1 |                  1 |
+| [uditarora](https://github.com/uditarora)                         |            3 |               0 |               2 |                  1 |
+| [akhti](https://github.com/akhti)                                 |            3 |               1 |               0 |                  0 |
+| [ceyzaguirre4](https://github.com/ceyzaguirre4)                   |            3 |               0 |               3 |                  0 |
+| [ruotianluo](https://github.com/ruotianluo)                       |            3 |               1 |              18 |                  3 |
+| [Lucas-Steinmann](https://github.com/Lucas-Steinmann)             |            3 |               0 |               3 |                  1 |
+| [thomasjpfan](https://github.com/thomasjpfan)                     |            3 |               0 |               1 |                  0 |
+| [skmatz](https://github.com/skmatz)                               |            3 |               0 |               0 |                  1 |
+| [kepler](https://github.com/kepler)                               |            3 |               0 |               0 |                  1 |
+| [mpariente](https://github.com/mpariente)                         |            3 |               0 |               6 |                  2 |
+| [authman](https://github.com/authman)                             |            3 |               0 |               2 |                  1 |
+| [areshytko](https://github.com/areshytko)                         |            3 |               0 |               6 |                  0 |
+| [hadim](https://github.com/hadim)                                 |            3 |               8 |               6 |                 10 |
+| [PhilJd](https://github.com/PhilJd)                               |            3 |               0 |               3 |                  0 |
+| [nrupatunga](https://github.com/nrupatunga)                       |            3 |               1 |               1 |                  0 |
+| [djbyrne](https://github.com/djbyrne)                             |            3 |               0 |               2 |                  5 |
+| [rzepinskip](https://github.com/rzepinskip)                       |            2 |               0 |               3 |                  1 |
+| [zerogerc](https://github.com/zerogerc)                           |            2 |               0 |               0 |                  3 |
+| [ericharper](https://github.com/ericharper)                       |            2 |               0 |               1 |                  0 |
+| [heytitle](https://github.com/heytitle)                           |            2 |               0 |               3 |                  0 |
+| [ivannz](https://github.com/ivannz)                               |            2 |               1 |               1 |                  0 |
+| [abhinavg97](https://github.com/abhinavg97)                       |            2 |               0 |               2 |                  0 |
+| [asrafulashiq](https://github.com/asrafulashiq)                   |            2 |               1 |               3 |                  2 |
+| [MattPainter01](https://github.com/MattPainter01)                 |            2 |               3 |               1 |                  2 |
+| [elliotwaite](https://github.com/elliotwaite)                     |            2 |               0 |               2 |                  0 |
+| [c00k1ez](https://github.com/c00k1ez)                             |            2 |               0 |               2 |                  2 |
+| [shreyasbapat](https://github.com/shreyasbapat)                   |            2 |               0 |               1 |                  2 |
+| [kevinc13](https://github.com/kevinc13)                           |            2 |               0 |               2 |                  1 |
+| [irene50288](https://github.com/irene50288)                       |            2 |               0 |               0 |                  0 |
+| [maximsch2](https://github.com/maximsch2)                         |            2 |               1 |               1 |                  0 |
+| [krfricke](https://github.com/krfricke)                           |            2 |               0 |               0 |                  0 |
+| [shivdhar](https://github.com/shivdhar)                           |            2 |               0 |               1 |                  1 |
+| [ashwinb](https://github.com/ashwinb)                             |            2 |               1 |               1 |                  0 |
+| [kumuji](https://github.com/kumuji)                               |            2 |               0 |               1 |                  1 |
+| [ybrovman](https://github.com/ybrovman)                           |            2 |               0 |               0 |                  0 |
+| [asafmanor](https://github.com/asafmanor)                         |            2 |               0 |               0 |                  1 |
+| [TheStoneMX](https://github.com/TheStoneMX)                       |            2 |               0 |               1 |                  0 |
+| [peteriz](https://github.com/peteriz)                             |            2 |               0 |               2 |                  1 |
+| [nsarang](https://github.com/nsarang)                             |            2 |               0 |               0 |                  6 |
+| [nanddalal](https://github.com/nanddalal)                         |            2 |               0 |               0 |                  0 |
+| [sidhanthholalkere](https://github.com/sidhanthholalkere)         |            2 |               0 |               2 |                  4 |
+| [jeffling](https://github.com/jeffling)                           |            2 |              15 |               1 |                 29 |
+| [jakubczakon](https://github.com/jakubczakon)                     |            2 |               1 |               2 |                  3 |
+| [JanSellner](https://github.com/JanSellner)                       |            2 |               0 |               2 |                  0 |
+| [zphang](https://github.com/zphang)                               |            2 |               0 |               1 |                  1 |
+| [Diuven](https://github.com/Diuven)                               |            2 |               0 |               1 |                  1 |
+| [ibraheem-moosa](https://github.com/ibraheem-moosa)               |            2 |               0 |               0 |                  0 |
+| [humandotlearning](https://github.com/humandotlearning)           |            2 |               0 |               0 |                  1 |
+| [jtamir](https://github.com/jtamir)                               |            2 |               0 |               0 |                  0 |
+| [monney](https://github.com/monney)                               |            2 |               0 |               3 |                  0 |
+| [dreamgonfly](https://github.com/dreamgonfly)                     |            2 |               0 |               4 |                  1 |
+| [tshrjn](https://github.com/tshrjn)                               |            2 |               0 |               4 |                  2 |
+| [tarepan](https://github.com/tarepan)                             |            2 |               0 |               4 |                  1 |
+| [DKandrew](https://github.com/DKandrew)                           |            2 |               0 |               6 |                  4 |
+| [maxjeblick](https://github.com/maxjeblick)                       |            2 |               0 |               5 |                  2 |
+| [mateuszpieniak](https://github.com/mateuszpieniak)               |            2 |               0 |               5 |                  6 |
+| [bkkaggle](https://github.com/bkkaggle)                           |            2 |               0 |               5 |                  1 |
+| [anthonytec2](https://github.com/anthonytec2)                     |            2 |               1 |               6 |                  1 |
+| [expectopatronum](https://github.com/expectopatronum)             |            2 |               1 |               2 |                  6 |
+| [srush](https://github.com/srush)                                 |            2 |               2 |               5 |                  4 |
+| [matthew-z](https://github.com/matthew-z)                         |            2 |               0 |               3 |                  5 |
+| [nathanpainchaud](https://github.com/nathanpainchaud)             |            2 |               0 |               6 |                  3 |
+| [HarshSharma12](https://github.com/HarshSharma12)                 |            2 |               0 |               2 |                  1 |
+| [ayberkydn](https://github.com/ayberkydn)                         |            2 |               0 |               2 |                  2 |
+| [ozen](https://github.com/ozen)                                   |            2 |               1 |               3 |                  3 |
+| [rmrao](https://github.com/rmrao)                                 |            2 |               0 |               4 |                  4 |
+| [kossnick](https://github.com/kossnick)                           |            2 |               0 |               4 |                  0 |
+| [aiyolo](https://github.com/aiyolo)                               |            2 |               0 |               4 |                  2 |
+| [moi90](https://github.com/moi90)                                 |            2 |               2 |               5 |                  2 |
+| [shoarora](https://github.com/shoarora)                           |            1 |               0 |               2 |                  1 |
+| [david-alexander-white](https://github.com/david-alexander-white) |            1 |               0 |               2 |                  0 |
+| [alsrgv](https://github.com/alsrgv)                               |            1 |               0 |               1 |                  1 |
+| [gerardrbentley](https://github.com/gerardrbentley)               |            1 |               0 |               1 |                  2 |
+| [j-dsouza](https://github.com/j-dsouza)                           |            1 |               0 |               0 |                  1 |
+| [songheony](https://github.com/songheony)                         |            1 |               0 |               0 |                  0 |
+| [ahendriksen](https://github.com/ahendriksen)                     |            1 |               0 |               1 |                  0 |
+| [tasercake](https://github.com/tasercake)                         |            1 |               0 |               1 |                  0 |
+| [pertschuk](https://github.com/pertschuk)                         |            1 |               0 |               1 |                  1 |
+| [clement-f](https://github.com/clement-f)                         |            1 |               0 |               0 |                  0 |
+| [TevenLeScao](https://github.com/TevenLeScao)                     |            1 |               0 |               1 |                  0 |
+| [kengz](https://github.com/kengz)                                 |            1 |               0 |               0 |                  0 |
+| [Jonas-Jaeger](https://github.com/Jonas-Jaeger)                   |            1 |               0 |               1 |                  0 |
+| [luiscape](https://github.com/luiscape)                           |            1 |               3 |               0 |                  7 |
+| [cdpierse](https://github.com/cdpierse)                           |            1 |               0 |               0 |                  0 |
+| [AntixK](https://github.com/AntixK)                               |            1 |               1 |               1 |                  1 |
+| [amoudgl](https://github.com/amoudgl)                             |            1 |               0 |               1 |                  1 |
+| [weipengOO98](https://github.com/weipengOO98)                     |            1 |               0 |               0 |                  0 |
+| [yassineAlouini](https://github.com/yassineAlouini)               |            1 |               0 |               0 |                  0 |
+| [wakandan](https://github.com/wakandan)                           |            1 |               0 |               1 |                  1 |
+| [MikeScarp](https://github.com/MikeScarp)                         |            1 |               0 |               1 |                  0 |
+| [BlackHC](https://github.com/BlackHC)                             |            1 |               1 |               0 |                  1 |
+| [jpcarzolio](https://github.com/jpcarzolio)                       |            1 |               0 |               0 |                  0 |
+| [rhsimplex](https://github.com/rhsimplex)                         |            1 |               0 |               0 |                  0 |
+| [VSJMilewski](https://github.com/VSJMilewski)                     |            1 |               0 |               1 |                  0 |
+| [alumae](https://github.com/alumae)                               |            1 |               0 |               1 |                  0 |
+| [ChenghaoMou](https://github.com/ChenghaoMou)                     |            1 |               0 |               1 |                  0 |
+| [Rezyapkin-Vyacheslav](https://github.com/Rezyapkin-Vyacheslav)   |            1 |               0 |               1 |                  0 |
+| [tridao](https://github.com/tridao)                               |            1 |               0 |               1 |                  1 |
+| [YehCF](https://github.com/YehCF)                                 |            1 |               0 |               1 |                  0 |
+| [willprice](https://github.com/willprice)                         |            1 |               0 |               2 |                  2 |
+| [goodok](https://github.com/goodok)                               |            1 |               0 |               1 |                  0 |
+| [LoicGrobol](https://github.com/LoicGrobol)                       |            1 |               0 |               1 |                  1 |
+| [bobkemp](https://github.com/bobkemp)                             |            1 |               0 |               1 |                  0 |
+| [captain695](https://github.com/captain695)                       |            1 |               0 |               0 |                  0 |
+| [hanbyul-kim](https://github.com/hanbyul-kim)                     |            1 |               0 |               0 |                  1 |
+| [InCogNiTo124](https://github.com/InCogNiTo124)                   |            1 |               0 |               1 |                  3 |
+| [edenafek](https://github.com/edenafek)                           |            1 |               0 |               0 |                  0 |
+| [christabella](https://github.com/christabella)                   |            1 |               0 |               2 |                  1 |
+| [stas6626](https://github.com/stas6626)                           |            1 |               0 |               2 |                  3 |
+| [eqs](https://github.com/eqs)                                     |            1 |               0 |               2 |                  0 |
+| [fschlatt](https://github.com/fschlatt)                           |            1 |               1 |               2 |                  1 |
+| [groadabike](https://github.com/groadabike)                       |            1 |               0 |               1 |                  0 |
+| [vr140](https://github.com/vr140)                                 |            1 |               0 |               1 |                  1 |
+| [akmalulkhairin](https://github.com/akmalulkhairin)               |            1 |               0 |               0 |                  0 |
+| [vikmary](https://github.com/vikmary)                             |            1 |               0 |               1 |                  0 |
+| [kvhooreb](https://github.com/kvhooreb)                           |            1 |               0 |               1 |                  1 |
+| [Kshitij09](https://github.com/Kshitij09)                         |            1 |               1 |               1 |                  3 |
+| [SiddhantRanade](https://github.com/SiddhantRanade)               |            1 |               0 |               1 |                  1 |
+| [bkhakshoor](https://github.com/bkhakshoor)                       |            1 |               0 |               1 |                  0 |
+| [hvy](https://github.com/hvy)                                     |            1 |               0 |               1 |                  0 |
+| [yi-ming-lin](https://github.com/yi-ming-lin)                     |            1 |               1 |               0 |                  0 |
+| [XDynames](https://github.com/XDynames)                           |            1 |               0 |               2 |                  1 |
+| [Lawiss](https://github.com/Lawiss)                               |            1 |               0 |               1 |                  0 |
+| [ExpectationMax](https://github.com/ExpectationMax)               |            1 |               1 |               1 |                  2 |
+| [rwesterman](https://github.com/rwesterman)                       |            1 |               0 |               1 |                  0 |
+| [elias-ramzi](https://github.com/elias-ramzi)                     |            1 |               0 |               1 |                  1 |
+| [ryanwongsa](https://github.com/ryanwongsa)                       |            1 |               0 |               1 |                  1 |
+| [guydav](https://github.com/guydav)                               |            1 |               0 |               1 |                  0 |
+| [fkorotkov](https://github.com/fkorotkov)                         |            1 |               0 |               0 |                  0 |
+| [p-wein](https://github.com/p-wein)                               |            1 |               0 |               2 |                  0 |
+| [Rexhaif](https://github.com/Rexhaif)                             |            1 |               0 |               0 |                  0 |
+| [fdelrio89](https://github.com/fdelrio89)                         |            1 |               0 |               1 |                  0 |
+| [nmiculinic](https://github.com/nmiculinic)                       |            1 |               0 |               0 |                  0 |
+| [Guitaricet](https://github.com/Guitaricet)                       |            1 |               0 |               2 |                  0 |
+| [nathanbreitsch](https://github.com/nathanbreitsch)               |            1 |               0 |               1 |                  0 |
+| [xssChauhan](https://github.com/xssChauhan)                       |            1 |               1 |               1 |                  2 |
+| [danpcampbell](https://github.com/danpcampbell)                   |            1 |               0 |               1 |                  0 |
+| [jaypmorgan](https://github.com/jaypmorgan)                       |            1 |               0 |               1 |                  0 |
+| [fgerzer](https://github.com/fgerzer)                             |            1 |               0 |               1 |                  0 |
+| [MartinPernus](https://github.com/MartinPernus)                   |            1 |               0 |               0 |                  1 |
+| [rmccorm4](https://github.com/rmccorm4)                           |            1 |               0 |               0 |                  0 |
+| [calclavia](https://github.com/calclavia)                         |            1 |               0 |               0 |                  6 |
+| [pitercl](https://github.com/pitercl)                             |            1 |               4 |               0 |                  4 |
+| [raphaelmemmesheimer](https://github.com/raphaelmemmesheimer)     |            1 |               0 |               0 |                  0 |
+| [lmxyy](https://github.com/lmxyy)                                 |            1 |               0 |               0 |                  0 |
+| [cdump](https://github.com/cdump)                                 |            1 |               0 |               0 |                  0 |
+| [dsblank](https://github.com/dsblank)                             |            1 |               0 |               0 |                  0 |
+| [yassersouri](https://github.com/yassersouri)                     |            1 |               0 |               0 |                  3 |
+| [vanAmsterdam](https://github.com/vanAmsterdam)                   |            1 |               0 |               0 |                  0 |
+| [ryosukehata](https://github.com/ryosukehata)                     |            1 |               0 |               0 |                  0 |
+| [jdb78](https://github.com/jdb78)                                 |            1 |               0 |               0 |                  0 |
+| [kazhang](https://github.com/kazhang)                             |            1 |               0 |               0 |                  1 |
+| [bigdatov](https://github.com/bigdatov)                           |            1 |               0 |               0 |                  0 |
+| [Separius](https://github.com/Separius)                           |            1 |               0 |               0 |                  0 |
+| [Derek-Wds](https://github.com/Derek-Wds)                         |            1 |               0 |               0 |                  0 |
+| [Dref360](https://github.com/Dref360)                             |            1 |               0 |               0 |                  1 |
+| [SurajDonthi](https://github.com/SurajDonthi)                     |            1 |               0 |               0 |                  3 |
+| [a-y-khan](https://github.com/a-y-khan)                           |            1 |               0 |               1 |                  0 |
+| [charlescatta](https://github.com/charlescatta)                   |            1 |               0 |               0 |                  0 |
+| [Jaesuny](https://github.com/Jaesuny)                             |            1 |               0 |               0 |                  0 |
+| [krzysztofwos](https://github.com/krzysztofwos)                   |            1 |               0 |               0 |                  0 |
+| [scarecrow1123](https://github.com/scarecrow1123)                 |            1 |               0 |               0 |                  1 |
+| [DavianYang](https://github.com/DavianYang)                       |            1 |               0 |               0 |                  0 |
+| [oddeirikigland](https://github.com/oddeirikigland)               |            1 |               0 |               0 |                  0 |
+| [kaushal-py](https://github.com/kaushal-py)                       |            1 |               0 |               0 |                  1 |
+| [DSergiu](https://github.com/DSergiu)                             |            1 |               0 |               0 |                  0 |
+| [airium](https://github.com/airium)                               |            1 |               0 |               0 |                  1 |
+| [pawarashish564](https://github.com/pawarashish564)               |            1 |               0 |               0 |                  0 |
+| [bernardomig](https://github.com/bernardomig)                     |            1 |               0 |               0 |                  0 |
+| [chappers](https://github.com/chappers)                           |            1 |               0 |               0 |                  0 |
+| [Beomi](https://github.com/Beomi)                                 |            1 |               0 |               0 |                  0 |
+| [bluetyson](https://github.com/bluetyson)                         |            1 |               0 |               0 |                  0 |
+| [xmotli02](https://github.com/xmotli02)                           |            1 |               0 |               0 |                  1 |
+| [Lothiraldan](https://github.com/Lothiraldan)                     |            1 |               1 |               0 |                  0 |
+| [baldassarreFe](https://github.com/baldassarreFe)                 |            1 |               0 |               0 |                  1 |
+| [xerus](https://github.com/xerus)                                 |            1 |               0 |               0 |                  0 |
+| [rish-16](https://github.com/rish-16)                             |            1 |               1 |               0 |                  1 |
+| [xeTaiz](https://github.com/xeTaiz)                               |            1 |               0 |               0 |                  0 |
+| [cool425589](https://github.com/cool425589)                       |            1 |               0 |               1 |                  0 |
+| [KevinMathewT](https://github.com/KevinMathewT)                   |            1 |               0 |               1 |                  0 |
+| [balloonanimal](https://github.com/balloonanimal)                 |            1 |               0 |               1 |                  0 |
+| [irustandi](https://github.com/irustandi)                         |            1 |               0 |               0 |                  2 |
+| [pwl](https://github.com/pwl)                                     |            1 |               1 |               0 |                  0 |
+| [vklyukin](https://github.com/vklyukin)                           |            1 |               0 |               0 |                  0 |
+| [sumanthratna](https://github.com/sumanthratna)                   |            1 |               0 |               1 |                  1 |
+| [akreuzer](https://github.com/akreuzer)                           |            1 |               0 |               0 |                  0 |
+| [patrickorlando](https://github.com/patrickorlando)               |            1 |               0 |               1 |                  1 |
+| [GimmickNG](https://github.com/GimmickNG)                         |            1 |               0 |               1 |                  0 |
+| [ludgerpaehler](https://github.com/ludgerpaehler)                 |            1 |               0 |               1 |                  0 |
+| [abefetterman](https://github.com/abefetterman)                   |            1 |               1 |               0 |                  0 |
+| [wassname](https://github.com/wassname)                           |            1 |               0 |               0 |                  3 |
+| [devashishshankar](https://github.com/devashishshankar)           |            1 |               0 |               1 |                  0 |
+| [haossr](https://github.com/haossr)                               |            1 |               0 |               1 |                  0 |
+| [christofer-f](https://github.com/christofer-f)                   |            1 |               1 |               1 |                  1 |
+| [adriantre](https://github.com/adriantre)                         |            1 |               0 |               0 |                  2 |
+| [kureta](https://github.com/kureta)                               |            1 |               0 |               0 |                  0 |
+| [antoinebrl](https://github.com/antoinebrl)                       |            1 |               0 |               1 |                  2 |
+| [theevann](https://github.com/theevann)                           |            1 |               0 |               0 |                  0 |
+| [harshalmittal4](https://github.com/harshalmittal4)               |            1 |               0 |               0 |                  1 |
+| [lewisacidic](https://github.com/lewisacidic)                     |            1 |               0 |               0 |                  0 |
+| [CodaP](https://github.com/CodaP)                                 |            1 |               0 |               0 |                  0 |
+| [brettkoonce](https://github.com/brettkoonce)                     |            1 |               0 |               0 |                  0 |
+| [tw991](https://github.com/tw991)                                 |            1 |               0 |               0 |                  0 |
+| [Lucklyric](https://github.com/Lucklyric)                         |            1 |               0 |               1 |                  0 |
+| [ksasi](https://github.com/ksasi)                                 |            1 |               0 |               1 |                  1 |
+| [blatr](https://github.com/blatr)                                 |            1 |               0 |               1 |                  0 |
+| [Sordie](https://github.com/Sordie)                               |            1 |               0 |               1 |                  0 |
+| [ftnext](https://github.com/ftnext)                               |            1 |               0 |               1 |                  0 |
+| [JackCaster](https://github.com/JackCaster)                       |            1 |               0 |               1 |                  3 |
+| [louis-she](https://github.com/louis-she)                         |            1 |               0 |               1 |                  0 |
+| [amogkam](https://github.com/amogkam)                             |            1 |               0 |               1 |                  0 |
+| [baeseongsu](https://github.com/baeseongsu)                       |            1 |               0 |               1 |                  0 |
+| [jaymody](https://github.com/jaymody)                             |            1 |               0 |               0 |                  0 |
+| [shijianjian](https://github.com/shijianjian)                     |            1 |               0 |               3 |                  5 |
+| [LeeJZh](https://github.com/LeeJZh)                               |            1 |               0 |               3 |                  0 |
+| [schwobr](https://github.com/schwobr)                             |            1 |               0 |               2 |                  1 |
+| [Erlemar](https://github.com/Erlemar)                             |            1 |               0 |               3 |                  1 |
+| [Nilanshrajput](https://github.com/Nilanshrajput)                 |            1 |               0 |               5 |                  1 |
+| [HansBambel](https://github.com/HansBambel)                       |            1 |               0 |               2 |                  9 |
+| [xingzhaolee](https://github.com/xingzhaolee)                     |            1 |               0 |               3 |                  5 |
+| [oke-aditya](https://github.com/oke-aditya)                       |            1 |               1 |               2 |                  0 |
+| [TylerYep](https://github.com/TylerYep)                           |            1 |               1 |               3 |                  2 |
+| [minhduc0711](https://github.com/minhduc0711)                     |            1 |               0 |               2 |                  0 |
+| [tamyiuchau](https://github.com/tamyiuchau)                       |            1 |               0 |               1 |                  0 |
+| [SubodhDahal](https://github.com/SubodhDahal)                     |            1 |               0 |               2 |                  0 |
+| [HenryJia](https://github.com/HenryJia)                           |            1 |               1 |               1 |                  8 |
+| [ghost](https://github.com/ghost)                                 |            1 |               0 |               3 |                  1 |
+| [jonashaag](https://github.com/jonashaag)                         |            1 |               0 |               3 |                  0 |
+| [MarioIshac](https://github.com/MarioIshac)                       |            1 |               0 |               3 |                  2 |
+| [chiragraman](https://github.com/chiragraman)                     |            1 |               1 |               7 |                  3 |
+| [Varal7](https://github.com/Varal7)                               |            1 |               0 |               2 |                  0 |
+| [VitorGuizilini](https://github.com/VitorGuizilini)               |            1 |               0 |               5 |                  2 |
+| [ssaru](https://github.com/ssaru)                                 |            1 |               0 |               3 |                  0 |
+| [mauvilsa](https://github.com/mauvilsa)                           |            1 |               0 |               2 |                  1 |
+| [lkhphuc](https://github.com/lkhphuc)                             |            1 |               2 |               4 |                  3 |
+| [sneiman](https://github.com/sneiman)                             |            1 |               0 |               9 |                 16 |
+| [Deeksha2501](https://github.com/Deeksha2501)                     |            1 |               0 |               2 |                  0 |
+| [lgvaz](https://github.com/lgvaz)                                 |            1 |               0 |               3 |                  4 |
+| [onkyo14taro](https://github.com/onkyo14taro)                     |            1 |               0 |               1 |                  0 |
+| [falceeffect](https://github.com/falceeffect)                     |            1 |               0 |               4 |                  1 |
+| [quinor](https://github.com/quinor)                               |            1 |               1 |               8 |                  3 |
+| [colehurwitz](https://github.com/colehurwitz)                     |            1 |               0 |               3 |                  0 |
+| [ssakhavi](https://github.com/ssakhavi)                           |            1 |               0 |               1 |                  1 |
+| [stas00](https://github.com/stas00)                               |            1 |               0 |               3 |                  2 |
+| [Molaire](https://github.com/Molaire)                             |            1 |               0 |               2 |                  1 |
+| [lorenzoFabbri](https://github.com/lorenzoFabbri)                 |            1 |               0 |               2 |                  1 |
+| [wongjoel](https://github.com/wongjoel)                           |            1 |               0 |               2 |                  0 |
+| [pwwang](https://github.com/pwwang)                               |            1 |               0 |               3 |                  0 |
+| [dscarmo](https://github.com/dscarmo)                             |            1 |               0 |               3 |                 10 |
+| [mortonjt](https://github.com/mortonjt)                           |            1 |               0 |               2 |                  0 |
+| [smallzzy](https://github.com/smallzzy)                           |            1 |               0 |               2 |                  1 |
+| [VismantasD](https://github.com/VismantasD)                       |            1 |               0 |               2 |                  0 |
+| [HHousen](https://github.com/HHousen)                             |            1 |               0 |               1 |                  0 |
+| [Llannelongue](https://github.com/Llannelongue)                   |            1 |               0 |               2 |                  0 |
+| [Vichoko](https://github.com/Vichoko)                             |            1 |               2 |              13 |                  4 |
+| [psinger](https://github.com/psinger)                             |            1 |               0 |               1 |                  2 |
+| [neighthan](https://github.com/neighthan)                         |            1 |               0 |               3 |                  0 |
+| [sshleifer](https://github.com/sshleifer)                         |            1 |               0 |              12 |                  4 |
+| [ctlaltdefeat](https://github.com/ctlaltdefeat)                   |            1 |               0 |               0 |                  1 |
+| [armavox](https://github.com/armavox)                             |            1 |               0 |               2 |                  0 |
+| [oplatek](https://github.com/oplatek)                             |            1 |               1 |               3 |                  4 |
+| [VasudevGupta7](https://github.com/VasudevGupta7)                 |            1 |               0 |               1 |                  0 |
+| [EliaCereda](https://github.com/EliaCereda)                       |            1 |               0 |               2 |                  1 |
+| [astariul-colanim](https://github.com/astariul-colanim)           |            1 |               0 |               5 |                  1 |
+| [karlinjf](https://github.com/karlinjf)                           |            1 |               0 |               2 |                  0 |
+| [abrahambotros](https://github.com/abrahambotros)                 |            1 |               0 |               2 |                  1 |
+| [zippeurfou](https://github.com/zippeurfou)                       |            1 |               0 |               1 |                  0 |
+| [hbredin](https://github.com/hbredin)                             |            1 |               0 |               3 |                  2 |
+| [ShomyLiu](https://github.com/ShomyLiu)                           |            1 |               0 |               4 |                  0 |

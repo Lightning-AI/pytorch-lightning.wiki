@@ -66,7 +66,7 @@ FYI, we are actually working on some semi-automatic workflow that would take the
 4. Check that you have included all substantial changes in [CHANGELOG.md](https://github.com/PyTorchLightning/pytorch-lightning/blob/master/CHANGELOG.md) together with release number and date (and remove redundant blank lines in list)
 5. _[optional]_ Create `sdist` locally and check if the attached package decoration (it is generated from our Readme) is correct and all images are shown
 6. Finally, [create the release](https://github.com/PyTorchLightning/pytorch-lightning/releases/new) which is automatically pushed to `pip`
-7. Open [Read-The-Docs](https://readthedocs.org/projects/pytorch-lightning/) and build release docs for this new release
+7. Open [Read-The-Docs](https://readthedocs.org/projects/pytorch-lightning/) and check that build was triggered (atm it shall be automated on RTD side)
 
 ### Release notes
 
@@ -78,6 +78,6 @@ The release notes shall be composed of the following three sections:
 ### After the release
 
 - do any promo as needed...
-- add me section to CHANGELOG and keep in mind that already created PRs are adding their changes to past release which shall be moved to the new unreleased section...
+- add me section to CHANGELOG and keep in mind that already created PRs are adding their changes to past releases which shall be moved to the new unreleased section...
 
 Disclaimer, this is an internal guideline document so if you have some more question or suggestion, please talk to @Borda or @edenlightning 

@@ -1,56 +1,60 @@
 # Make a new Release
 
-This job is a sweet end after a hard days work of fixing bugs and adding new features, but still very crucial because when a package is released to `pip` it cannot be changed...
+This job is a sweet end after a hard days' work of fixing bugs and adding new features, but still very crucial because when a package is released to `pip` it cannot be changed...
 
 **Note** that `pip` takes the package and sign with the release version, this version is unique and unlike GitHub releases, once it is released it does not allow to (after removing the original one) use its release number anymore in the future...
 
 ## Release strategy
 
 We are utilizing [semantics version convention](https://semver.org/) structured as M.F.B meaning Major, Feature, and Bugfix release.
-We keep all development in the default branch, so all PRs are targeting the `master` branch and all Major and Feature releases are tagged on this default branch. The Bugfix releasing is tightly linked to its closes Feature release (note that M.0.0 is also Feature release even F=0), in particular with each feature release M.F.0 we create a branch with the then very same name `release/M.F.x` where _M_ and _F_ are specific numbers and _x_ stands for the floating bugfix branch. This yield to cherry-picking bugfix commits from the default branch to this bugfix branch, see illustration below:
+We have separated the bug-fix and feature development (also internal refactoring) into two parallel streams to increase the PL stability.
+Also for the elimination of any coincidences in parallel develop branches/PRs and for future simplification, we enforce linear history meaning that all PR before imaging has to be aligned to on top of the target branch and all tests have to pass accordingly.
+Spoke about the linear history, all releases from now (as we did till v1.0.5) shall be made from the master/default branch (all the relevant tags shall be found on this branch).
+
+_Note: The Bugfix releasing is tightly linked to its closes Feature release (note that M.0.0 is also Feature release even F=0), in particular with each feature release M.F.0 we create a branch with the then very same name `release/M.F.x` where _M_ and _F_ are specific numbers and _x_ stands for the floating bugfix branch._
+
+Said so we strictly differ from bug-fix PRs and enhancement/refactoring PRs:
+- **bug-fix**: they are critical and they shall land as-soon-as-possible and the master branch to be released with the sooner bug-fix release.
+- **enhancement/refactoring**: there are essential for PL evolutions, but they are not critical or (most likely) fixing anything on the latest feature release...
+
+### Extra notes for feature branch/release
+1. there is an extra development branch `release/M.F-dev` and all these PR shall land there
+2. this branch shall be kept updated against the master, at-this-moment we will merge master (better rebase master) after each bug-fix release is made, approximately every week
+3. when the times come and the last bug-fix release is made for past feature release (as we run 8 weeks big-fix release cycle, most likely M.F.8 will be the last one) we rebase `release/M.F-dev` in master/default branch and merge without squash to preserve all particular development and contributors agnoligemnts
+4. if all the above was done, we are ready for release-candidate (RC).
+
+**Friendly suggestion:** push time to time your breach to the origin (Github) which will trigger a full build and you may discover eventual issue sooner than at the end of your cherry-picking, good commit count is 2-3. This is recommended especially you have to solve some collision while this cherry-picking...
+
+Let's assume a model situation when we have only three bug-fix releases and after `1.1.3` there shall be feature release `1.2.0` and `..` denotes rebase instead of direct graph connection
 ```
-master:  ---f1----f2----f3---b1---b2---f4---b3---f5---b4---b5---b6---f6---b7---f7---f8---b8---b9---
-                        |                                                           |
-TAG:                   1.0.0              1.0.1                1.0.2               1.1.0    1.1.1
-                         \                  |                    |                   \        |
-release/1.0.x:            \--b1---b2--------b3---------b4---b5---b6                   |       |
-release/1.1.x:                                                                        \--b8---b9
+TAG:                   1.1.0              1.1.1                1.1.2               1.1.3                     1.2.0
+                        |                   |                    |                   |                         |
+master:  ---f1----f2----f3---b1---b2--------b3---------b4---b5---b6-------------b7---b8---f4-f5-f6---f8---b8---b9---
+                        |                   |                    |                        |
+release/1.2-dev:         \------------f4     \-f4--f5              \-f4-f5--f6            |
+                                       \......./    \................/../    \.........../
 ```
 
 ## Make a release
 
-This preparing content for a particular release depends on what kind of release we are making - feature/bugfix. Bellow, we shortly talk about what shall be prepared for making a smooth release.
-
 ### Pre-release requirements/assumptions
 
 As described in the Release strategy above we are merging all PR to the default/master branch. 
-We need to make sure that during PR review all points from both checklists ([before submitting](https://github.com/PyTorchLightning/pytorch-lightning/blob/master/.github/PULL_REQUEST_TEMPLATE.md#before-submitting) and [PR review](https://github.com/PyTorchLightning/pytorch-lightning/blob/master/.github/PULL_REQUEST_TEMPLATE.md#pr-review)) are addressed, in particular for release purposes we rely on filling milestones and setting `bug/fix` label.
-At this moment we do not use any automatic merging so the final merge to master is performed by a PL core contributor and at this time he has to check that the PR has assigned a release version according to milestone and label resolution - meaning if PR is indicated as bugfix aka `1.0.x` milestone and has `bug/fix` label it shall be added to open release, e.g. `1.0.7`.
+We need to make sure that during PR review all points from both checklists ([before submitting](https://github.com/PyTorchLightning/pytorch-lightning/blob/master/.github/PULL_REQUEST_TEMPLATE.md#before-submitting) and [PR review](https://github.com/PyTorchLightning/pytorch-lightning/blob/master/.github/PULL_REQUEST_TEMPLATE.md#pr-review)) are addressed.
 
-### Feature release
+**Optional:** At this moment we do not use any automatic merging so the final merge to master is performed by a PL core contributor and at this time he has to check that the PR has assigned a release version according to milestone and label resolution - meaning if PR is indicated as bugfix aka `1.0.x` milestone and has `bug/fix` label it shall be added to open release, e.g. `1.0.7`.
 
-This is simple as we are releasing from the master which is also PR target so all commits there shall be fine all the time.
-The only difficulty is (a) updating changelog with missing notes as it is after a quite long time and (b) filtering changelog by notes/commits which were already released as part of any previous bugfix release.
+The eventually had part can be rebasing feature branch on top of master. Ideally, the bug-fixes shall be minimal so any features or refactorings shall land smoothly.
+Also, we shall make frequent rebasing on the master to minimize misalignment reduces the final work on resolving potential conflicts
 
-_Sanity check, open actual changelog and most notes shall be in **Added** or **Changed** eventually **Deprecated/Removed**._
+### Feature/Bugfix release
 
-### Bugfix release
+Both are simple as we are releasing from the master/default nd at ll time we shall have the master branch green - all checks passing.
+The only difficulty is filtering changelog by notes/commits which were already released as part of any previous bugfix release.
 
-In principle, this is cherry-picking from default/master branch all bugfixes related to the last feature release as illustrated in the scheme above. To do you use any Git IDE by your preference and open the ZenHub release report.
-
-1. Double check that all [merged PRs in last week](https://github.com/PyTorchLightning/pytorch-lightning/pulls?q=is%3Apr+is%3Aclosed+sort%3Aupdated-desc) (we have a weekly cycle for bugfix releasing) have set a milestone, label, and release. If some is missing or you are not sure that it is correct aka PR title says it is a feature but it is set labeled as a bug or set in bugfix milestone ask @edenlightning or @tchaton.
-2. Close actual release and show [its report](https://app.zenhub.com/workspaces/lightning-all-5f9840e8ac6aae0010d13f8f/reports/release?release=5fabbf10ad9b1d519282c067) which you will use for cherry-picking.
-3. Create a new branch e.g. `release/1.0.7` for this lets say `1.0.7` release from base `release/1.0.x`
-4. Find the oldest commit in the released report from the last release, in this demo case from `1.0.6`
-5. Start cherry-picking one by one all commits presented in the release report - if needed solve collision and add missing change notes
-6. Verify that all picked commits have change note (if needed, e.g. docs edit does not need be mentioned in changelog)
-7. Push `release/1.0.7` to the origin (GitHub) and wait till all build passes
-8. Merge this temp branch to bugfix  branch `release/1.0.x` without squashing, all build shall be taken over as the last commit os the same from you pushed to `release/1.0.7`
-9. if not done yet, increase version in `__init__.py` and continue to Publish release
-
-Friendly suggestion: push time to time you breach to the origin (Github) which will trigger a full build and you may discover eventual issue sooner than at the end of your cherry-picking, good commit count is 2-3. This is recommended especially you have to solve some collision while this cherry-picking...
-
-_Sanity check, open actual changelog, and section **Added** shall be almost empty and most notes shall be in **Fixed** section._
+**Sanity checks:**
+- _Feature release:_ actual changelog and most notes shall be in **Added** or **Changed** eventually **Deprecated/Removed**._
+- _Bugfix release:_ section **Added** in actual changelog shall be almost empty and most notes shall be in **Fixed** section._
 
 FYI, we are actually working on some semi-automatic workflow that would take the last commit, check whether it is a candidate to ongoing bugfix release and create a secondary PR to this release branch.
 

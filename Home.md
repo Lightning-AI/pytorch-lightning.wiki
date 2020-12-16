@@ -5,7 +5,7 @@ The main goal of this front page collection is to link resources and describe so
 - [[Tutorials and BlogPosts with Lightning|Tutorials-and-BlogPosts]]
 - [[Videos and Lectures with Lightning|Videos-and-Lectures]]
 
-For core-contributors
+Maintenance
 
 - [[How to review PRs|Review-guidelines]]
-- [[How to do release|Releasing]]
+- [[Lightning Releases|Releasing]]
